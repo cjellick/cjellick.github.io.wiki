@@ -172,3 +172,7 @@ mount
 export DOCKER_HOST=$(dmachine url) DOCKER_AUTH=identity
 dmachine ip
 
+### References
+* https://docs.docker.com/userguide/dockerlinks/
+* https://docs.docker.com/articles/networking/
+* https://docs.docker.com/reference/api/docker_remote_api_v1.16/
