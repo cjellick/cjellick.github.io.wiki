@@ -1,4 +1,6 @@
-Borrowed heavily from the Docker user's guide and other documenation on docker.com
+These are notes I used to give a interactive/hands-on talk at the Phoenix Docker meetup.
+
+I borrowed heavily from the Docker user's guide and other documentation on docker.com. Specifice references at the bottom.
 
 ## Ports
 
