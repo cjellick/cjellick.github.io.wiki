@@ -2,6 +2,8 @@ These are notes I used to give a interactive/hands-on talk at the Phoenix Docker
 
 I borrowed heavily from the Docker user's guide and other documentation on docker.com. Specifice references at the bottom.
 
+***Disclaimer***: These were just the personal notes I used to work through the demo. They don't provide the full context given in the talk. Also, much of what you see here can also be found in the Docker documentation and tutorials. If you are working through these examples, consider also looking at those resources as well. I like to the ones I used most at the bottom.
+
 ## Ports
 
 ### Start a basic container running a python web app
