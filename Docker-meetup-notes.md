@@ -77,6 +77,8 @@ In a container with host net:
 docker run -it --net="host" --name hostnet ubuntu /bin/bash
 ip addr show
 ```
+They match!
+
 Start a container using another container's network:
 ```
 docker run -it --net="container:_name_" ubuntu /bin/bash
