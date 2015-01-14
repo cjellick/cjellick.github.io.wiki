@@ -83,7 +83,7 @@ Start a container using another container's network:
 ```
 docker run -it --net="container:_name_" ubuntu /bin/bash
 # Go checkout host network
-netcat -l -p 5000 # Fail
+netcat -l -p 5000 # Fail because the container sharing this containers network ns is already listening on that port
 ```
 Ok, for completeness, none:
 ```
